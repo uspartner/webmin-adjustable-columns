@@ -1,0 +1,4 @@
+desc=Adjustable Columns
+longdesc=Every table with more than 1 column can be made wider or narrower with the mouse, like the File Explorer of Windows. For Webmin and Usermin with the Authentic theme. By USPartner.ca
+category=webmin
+version=1.0
