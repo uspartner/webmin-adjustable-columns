@@ -2,6 +2,8 @@
 
 **In short:** in every Webmin (and Usermin) table with more than 1 column, you can make a column wider or narrower with the mouse, like in the Windows File Explorer. Long text wraps instead of running over the next column. Your widths are kept in your own browser.
 
+> **Made with the help of an AI assistant (Claude), then tested by us on our own servers.** Please look it over before you use it on an important server.
+
 Full guide with pictures: https://uspartner.ca/guides:columns:start
 
 The same thing for a DokuWiki wiki: https://github.com/uspartner/dokuwiki-plugin-adjustablecolumns
