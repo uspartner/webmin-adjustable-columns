@@ -8,6 +8,12 @@ Full guide with pictures: https://uspartner.ca/guides:columns:start
 
 The same thing for a DokuWiki wiki: https://github.com/uspartner/dokuwiki-plugin-adjustablecolumns
 
+## Screenshots
+
+![The Adjustable Columns page in Webmin](screenshots/columns-page.png)
+
+![Drag the line between two columns](screenshots/columns-how.png)
+
 ## How to use it
 
 1. Put the mouse on the line between 2 columns: the pointer becomes ↔.
